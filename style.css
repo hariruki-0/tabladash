@@ -126,79 +126,160 @@ section {
     animation: float 6s infinite ease-in-out;
 }
 
-/* ABOUT PAGE FIXED */
+/* =========================
+   ABOUT PAGE BASE
+========================= */
 .about-page {
+    background: #fff0f5;
     font-family: 'Quicksand', sans-serif;
-    background: #fdf0f5;
 }
 
-/* BOARD (IMPORTANT SIZE CONTROL) */
-.about-page .board {
-    position: relative;
-    width: 1200px;
-    height: 850px;
-    margin: 60px auto;
-    background: #fde6ee;
-    border-radius: 25px;
-    box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+/* NOTEBOOK LAYOUT */
+.notebook {
+    display: flex;
+    max-width: 1000px;
+    margin: 40px auto;
+    border-radius: 20px;
     overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* BOTH PAGES */
+.page {
+    width: 50%;
+    padding: 20px;
+    position: relative;
+}
+
+/* =========================
+   LEFT PAGE (PINK)
+========================= */
+.left-page {
+    background: #ffd6e7;
+    padding-top: 140px; /* space for title + photo */
+}
+
+/* TOP CLUSTER (TITLE + PHOTO) */
+.top-cluster {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
 }
 
 /* TITLE */
-.about-page .title {
-    position: absolute;
-    top: 20px;
-    left: 50%;
-    transform: translateX(-50%);
-    font-size: 40px;
-    color: #ff8fc4;
+.big-title {
+    font-size: 42px;
+    line-height: 0.9;
 }
 
-/* CENTER PHOTO */
-.about-page .center-photo {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%) rotate(-2deg);
-    width: 350px;
-    border-radius: 20px;
-    border: 10px solid white;
+.about {
+    color: #ff3cac; /* fuchsia */
+    display: block;
 }
 
-/* CARDS */
-.about-page .scrapbook-card {
-    position: absolute;
-    width: 220px;
-    background: white;
+.me {
+    color: #3b82f6; /* blue */
+    display: block;
+}
+
+/* PHOTO */
+.photo-box {
+    border: 3px dashed #ff69b4;
+    padding: 6px;
+    background: #fff;
+}
+
+.photo-box img {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+}
+
+/* =========================
+   RIGHT PAGE (PURPLE)
+========================= */
+.right-page {
+    background: #e6dcff;
+}
+
+/* RIGHT TITLE */
+.right-page .big-title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+/* =========================
+   CARDS (SCRAPBOOK STYLE)
+========================= */
+.card {
+    background: #ffffffcc;
     padding: 15px;
+    margin-bottom: 15px;
     border-radius: 15px;
-    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+
+    border: 2px dashed #999;
+
+    transform: rotate(-1deg);
 }
 
-/* POSITIONS */
-.about-page .left1 { top: 120px; left: 60px; }
-.about-page .left2 { bottom: 120px; left: 80px; }
-.about-page .right1 { top: 140px; right: 80px; }
-.about-page .right2 { bottom: 120px; right: 100px; }
-
-/* DECOR */
-.about-page .sticker {
-    position: absolute;
-    width: 70px;
-    animation: float 4s infinite ease-in-out;
+/* slight variation */
+.card:nth-child(even) {
+    transform: rotate(1deg);
 }
 
-.about-page .spin {
-    animation: spin 6s linear infinite;
+/* CARD TITLES */
+.card h3 {
+    margin-bottom: 10px;
+    font-size: 15px;
 }
 
-@keyframes spin {
-    from { transform: rotate(0); }
-    to { transform: rotate(360deg); }
+/* LIST STYLE */
+.card ul {
+    padding-left: 18px;
 }
 
-@keyframes float {
-    50% { transform: translateY(-15px); }
+.card li {
+    margin-bottom: 5px;
+}
+
+/* =========================
+   BORDER COLORS (LIKE DRAWN)
+========================= */
+.likes { border-color: #4caf50; }
+.brands { border-color: #ff69b4; }
+.colors { border-color: #000; }
+
+.profile { border-color: #ff69b4; }
+.dislikes { border-color: #888; }
+.artists { border-color: #ff69b4; }
+.shows { border-color: #ff69b4; }
+
+/* =========================
+   MOBILE FIX
+========================= */
+@media (max-width: 768px) {
+
+    .notebook {
+        flex-direction: column;
+    }
+
+    .page {
+        width: 100%;
+    }
+
+    .top-cluster {
+        position: relative;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .left-page {
+        padding-top: 20px;
+    }
 }
 
 /* DIARY */
