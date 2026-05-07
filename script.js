@@ -20,3 +20,4 @@ document.querySelectorAll(".read-more").forEach(btn => {
         btn.textContent = card.classList.contains("active") ? "show less" : "read more";
     });
 });
+
