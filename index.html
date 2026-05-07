@@ -1,54 +1,85 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
     <title>My College Diary</title>
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <div class="page-transition"></div>
+<div class="page-transition"></div>
 
-<header>
-    <h1>My College Diary</h1>
-    <nav>
-        <a href="index.html">Home</a>
+<!-- DREAMY BACKGROUND -->
+<div class="bg-blur blur1"></div>
+<div class="bg-blur blur2"></div>
+<div class="bg-blur blur3"></div>
+
+<!-- FLOATING GLASS NAVBAR -->
+<header class="glass-header">
+
+    <div class="logo">
+        My College Diary
+    </div>
+
+    <nav class="glass-nav">
+        <a href="index.html" class="active">Home</a>
         <a href="about.html">About</a>
         <a href="diary.html">Diary</a>
         <a href="gallery.html">Gallery</a>
         <a href="contact.html">Contact</a>
     </nav>
+
 </header>
 
+<!-- HERO SECTION -->
 <section class="hero">
 
     <div class="hero-left">
+
+        <p class="intro">HELLO THERE ✨</p>
+
         <h1>
             Hi, I'm <br>
             <span>Janna-May A. Tablada</span>
         </h1>
+
         <h2>BSIT Student</h2>
 
-        <p>
-            I am documenting my college journey, sharing my experiences,
-            projects, and growth as a student in Information Technology.
+        <p class="hero-description">
+            I document my college journey, memories, projects,
+            and experiences as an Information Technology student.
         </p>
 
         <div class="hero-buttons">
-            <a href="diary.html" class="btn primary">View Diary</a>
-            <a href="about.html" class="btn secondary">About Me</a>
+            <a href="diary.html" class="btn primary">
+                View Diary
+            </a>
+
+            <a href="about.html" class="btn secondary">
+                About Me
+            </a>
         </div>
+
     </div>
 
     <div class="hero-right">
-        <img src="me.jpg" alt="My Photo">
+
+        <div class="image-card">
+            <img src="me.jpg" alt="My Photo">
+        </div>
+
     </div>
 
 </section>
-</footer>
 
 <script src="script.js"></script>
 
 </body>
 </html>
-

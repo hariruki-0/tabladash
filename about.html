@@ -1,72 +1,171 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>About Me</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Me</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+
 </head>
 
-<body class="about-page">
+<body>
 
-<header>
-    <h1>About Me</h1>
+<header class="glass-header">
+
+    <div class="logo">
+        About Me
+    </div>
+
+    <nav class="glass-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="diary.html">Diary</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
 </header>
 
-<section class="notebook">
+<section class="about-layout">
 
     <!-- LEFT PAGE -->
-    <div class="page left-page">
 
-    <!-- TOP CLUSTER -->
-    <div class="top-cluster">
-        <h1 class="big-title">
-            <span class="about">ABOUT</span>
-            <span class="me">ME!</span>
-        </h1>
+    <div class="left-page">
 
-        <div class="photo-box">
-            <img src="profile.jpg">
+        <div class="title">
+            <div class="about">ABOUT</div>
+            <div class="me">ME!</div>
         </div>
+
+        <!-- STARS -->
+
+        <img src="satar.jpg" class="star star1">
+        <img src="strawberry.jpg" class="star star2">
+
+        <!-- PROFILE PHOTO -->
+
+        <div class="box purple profile-pic">
+            <img src="porw.jpg">
+        </div>
+
+        <!-- PROFILE -->
+
+        <div class="box pink profile-box">
+
+            <h3>PROFILE ♡</h3>
+
+            <p>nn: chabilita</p>
+            <p>age: 20</p>
+            <p>mbti: INFJ</p>
+            <p>birthday: 07-06-2005</p>
+            <p>zodiac: Cancer</p>
+
+        </div>
+
+        <!-- LIKES -->
+
+        <div class="box pink likes-box">
+
+            <h3>LIKES</h3>
+
+            <p>♡ Cat</p>
+            <p>♡ Games</p>
+            <p>♡ Chess</p>
+            <p>♡ Plushies</p>
+
+        </div>
+
+        <!-- FUN FACT -->
+
+        <div class="box purple funfact-box">
+
+            <h3>FUN FACT</h3>
+
+            <p>☆ I sometimes adopt every cat I see on the street.</p>
+            <p>☆ I can switch from super quiet to super talkative depending on the vibe.</p>
+
+        </div>
+
+        <!-- PHOTO BOX -->
+
+        <div class="box purple empty-box">
+
+            <img src="profile.jpg" class="inside-photo">
+
+        </div>
+
+        <!-- SMALL TEXT -->
+
+        <div class="box pink small-box">
+
+            <p class="small-text">JPXFRD</p>
+
+        </div>
+
+        <!-- STICKERS -->
+
+        <img src="bow.jpg" class="sticker bow">
+        <img src="flower.jpg" class="sticker flower">
+        <img src="mail.jpg" class="sticker mail">
+
     </div>
 
-    <!-- CARDS -->
-    <div class="card likes">
-        <h3>LIKES ♪</h3>
-        <ul>
-            <li>drawing</li>
-            <li>photography</li>
-            <li>nature</li>
-            <li>manga</li>
-        </ul>
+    <!-- RIGHT PAGE -->
+
+    <div class="right-page">
+
+        <!-- STICKERS -->
+
+        <img src="catto.jpg" class="sticker cat">
+        <img src="fazbear.jpg" class="sticker bear">
+        <img src="tawog,jpg" class="sticker mushroom">
+
+        <!-- SIDE PHOTO -->
+
+        <div class="box purple side-photo">
+
+            <img src="kiddo.jpg">
+
+        </div>
+
+        <!-- FAVORITES -->
+
+        <div class="box pink favorite-box">
+
+            <h3>TOP FAVORITES ♡</h3>
+
+            <p>Shawarma</p>
+            <p>Fruits</p>
+            <p>Minion</p>
+
+        </div>
+
+        <!-- MORE ABOUT -->
+
+        <div class="box purple more-box">
+
+            <h3>MORE ABOUT ME ☆</h3>
+
+            <p> I’m an ambivert who enjoys both quiet moments and fun social vibes.
+                I’m bisexual, a huge cat lover, and obsessed with purple and pink aesthetics.
+                Music is a big part of my life since I listen to it almost 24/7,
+                and I also love fruits and playing video games during my free time.</p>
+
+        </div>
+
+        <!-- STICKERS -->
+
+        <img src="headphone.jpg" class="sticker headphone">
+        <img src="cd.jpg" class="sticker phone">
+
     </div>
 
-    <div class="card brands">
-        <h3>BRANDS</h3>
-        <ul>
-            <li>Nike</li>
-            <li>Converse</li>
-            <li>Vans</li>
-            <li>Sanrio</li>
-        </ul>
-    </div>
-
-    <div class="card colors">
-        <h3>FAV COLORS</h3>
-        <ul>
-            <li>purple</li>
-            <li>pink</li>
-            <li>white</li>
-        </ul>
-    </div>
-
-</div>
 </section>
-
-<footer>
-    <p>© My Diary</p>
-</footer>
 
 </body>
 </html>
